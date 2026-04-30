@@ -1,6 +1,6 @@
 package com.example.notepad.presentation.home
 
-import androidx.compose.animation.*
+import androidx.compose.material.icons.automirrored.filled.NoteAdd
 import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -238,7 +238,7 @@ fun EmptyState(isSearching: Boolean, modifier: Modifier = Modifier) {
         verticalArrangement = Arrangement.Center
     ) {
         Icon(
-            imageVector = if (isSearching) Icons.Default.SearchOff else Icons.Default.NoteAdd,
+            imageVector = if (isSearching) Icons.Default.SearchOff else Icons.AutoMirrored.Filled.NoteAdd,
             contentDescription = null,
             modifier = Modifier.size(72.dp),
             tint = MaterialTheme.colorScheme.outline
