@@ -1,0 +1,4 @@
+# Tell GitHub Linguist to ignore generated/vendor directories
+build/ linguist-generated=true
+.gradle/ linguist-generated=true
+*.xml linguist-detectable=false
